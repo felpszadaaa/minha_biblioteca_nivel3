@@ -1,6 +1,6 @@
 # Minha Biblioteca — Desk App III
 
-Versão de terminal com banco de dados SQLite e operações CRUD para livros, alunos e professores.
+Terminal com banco de dados SQLite e operações CRUD para livros, alunos e professores.
 
 ## Como executar
 
@@ -25,3 +25,6 @@ O arquivo `biblioteca.db` será criado automaticamente. Os dados continuam salvo
 ```bash
 python -m unittest discover -s tests -v
 ```
+
+## Link do Video Youtube
+## https://youtu.be/ttKMzVAfzgA
